@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 455" role="img" aria-labelledby="title desc">
+  <title id="title">Wrapper Offline WrappereD</title>
+  <desc id="desc">Chrome-style Wrapper Offline wordmark with red and blue mascot bubbles.</desc>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".22" stop-color="#f9fbff"/>
+      <stop offset=".46" stop-color="#9aa9cf"/>
+      <stop offset=".58" stop-color="#fff"/>
+      <stop offset=".75" stop-color="#b9c8ef"/>
+      <stop offset="1" stop-color="#26304a"/>
+    </linearGradient>
+    <linearGradient id="blueChrome" x1="0" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#faffff"/>
+      <stop offset=".38" stop-color="#9edcff"/>
+      <stop offset=".68" stop-color="#167de1"/>
+      <stop offset="1" stop-color="#08186a"/>
+    </linearGradient>
+    <linearGradient id="redBall" x1=".15" y1=".1" x2=".85" y2=".9">
+      <stop offset="0" stop-color="#ff6b8d"/>
+      <stop offset=".45" stop-color="#ed1839"/>
+      <stop offset="1" stop-color="#9e001f"/>
+    </linearGradient>
+    <linearGradient id="blueBall" x1=".2" y1=".05" x2=".75" y2=".95">
+      <stop offset="0" stop-color="#91dcff"/>
+      <stop offset=".42" stop-color="#20a6ef"/>
+      <stop offset="1" stop-color="#0860b7"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="7" dy="12" stdDeviation="5" flood-color="#12071f" flood-opacity=".75"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="4" dy="6" stdDeviation="3" flood-color="#09051f" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M55 207 C55 158 96 134 140 160 C150 130 180 115 210 119 C257 124 278 174 260 210 C305 190 352 223 350 268 C346 320 297 341 257 313 C239 353 185 363 151 334 C109 350 62 325 55 278 C30 269 27 230 55 207Z" fill="url(#redBall)" stroke="#ff5a7a" stroke-width="10"/>
+    <ellipse cx="84" cy="246" rx="66" ry="70" transform="rotate(-28 84 246)" fill="#ff86a0" stroke="#a91138" stroke-width="8"/>
+    <ellipse cx="258" cy="144" rx="128" ry="112" transform="rotate(-12 258 144)" fill="url(#redBall)" stroke="#ff5a7a" stroke-width="10"/>
+    <ellipse cx="214" cy="118" rx="54" ry="30" transform="rotate(-35 214 118)" fill="#fff" opacity=".9"/>
+    <ellipse cx="274" cy="86" rx="18" ry="26" transform="rotate(-20 274 86)" fill="#fff" opacity=".85"/>
+
+    <path d="M48 286 C77 264 109 264 137 284 C168 267 203 279 220 309 C252 295 299 306 313 348 C327 398 282 425 240 410 C217 440 166 447 139 418 C96 438 49 416 44 374 C21 365 20 317 48 286Z" fill="url(#blueBall)" stroke="#3d7fe9" stroke-width="9"/>
+    <ellipse cx="196" cy="318" rx="130" ry="108" transform="rotate(-18 196 318)" fill="url(#blueBall)" stroke="#4c96ef" stroke-width="10"/>
+    <ellipse cx="145" cy="286" rx="55" ry="29" transform="rotate(-32 145 286)" fill="#fff" opacity=".92"/>
+    <ellipse cx="242" cy="284" rx="17" ry="24" transform="rotate(-18 242 284)" fill="#fff" opacity=".9"/>
+    <ellipse cx="220" cy="390" rx="86" ry="30" transform="rotate(-25 220 390)" fill="#0963b7" opacity=".5"/>
+  </g>
+
+  <g filter="url(#softShadow)" font-family="'Nimbus Sans Narrow','Liberation Sans Narrow','Arial Narrow',sans-serif" font-weight="900" font-style="italic">
+    <text x="300" y="292" font-size="278" fill="#3f4c69" stroke="#ff4fb7" stroke-width="5" stroke-linejoin="round" letter-spacing="-18">W</text>
+    <text x="455" y="292" font-size="278" fill="url(#chrome)" stroke="#f4f7ff" stroke-width="9" stroke-linejoin="round" letter-spacing="-14">rapper</text>
+
+    <text x="1510" y="292" font-size="176" fill="#eef2ff" stroke="#2d3448" stroke-width="5" stroke-linejoin="round" letter-spacing="-5">OFFLINE</text>
+
+    <path d="M1270 347 L1945 347 L1924 455 L1247 455Z" fill="#34236f" stroke="#d8f0ff" stroke-width="6"/>
+    <path d="M1288 350 L1964 350 L1944 438 L1268 438Z" fill="#ff1f38" stroke="#174aa5" stroke-width="10"/>
+    <text x="1298" y="424" font-size="130" fill="#fff" stroke="#b40018" stroke-width="3" letter-spacing="-4">WRAPPERE</text>
+    <text x="1860" y="424" font-size="130" fill="#fff" stroke="#b40018" stroke-width="3">D</text>
+  </g>
+</svg>
